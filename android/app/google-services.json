@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "587576098564",
+    "project_id": "aypasa-pooja",
+    "storage_bucket": "aypasa-pooja.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:587576098564:android:2b5bf4abd16ece8fd41a51",
+        "android_client_info": {
+          "package_name": "com.aypasapooja"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrSPvzEPWEwBn-zcdTbMO7dbhdf0ih9IE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
